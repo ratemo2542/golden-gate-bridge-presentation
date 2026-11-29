@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Verify PowerPoint artifact exists
         run: test -s Golden_Gate_Bridge.pptx
       - name: Validate PowerPoint archive integrity
